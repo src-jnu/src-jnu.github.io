@@ -1,8 +1,14 @@
 ---
 
+- title: SELENDIS&#58; Securing RDMA over Untrusted SmartNICs with Hardware-Enforced Protection
+  author: Daehee Kang, Myungsung You and Taejune Park
+  where: IEEE International Conference on Computer Communications 2027
+  abbr: INFOCOM'27
+  date: May. 2027.
+
 - title: MARIO&#58; Multi-stage adapter for reducing privacy leakage in split learning through representation exposure control
   author: Seongsu Moon and Taejune Park
-  where: IEEE Annual Computer Security Applications Conference (ACSAC) 2026
+  where: IEEE Annual Computer Security Applications Conference 2026
   abbr: ACSAC'26
   date: Dec. 2026.
 

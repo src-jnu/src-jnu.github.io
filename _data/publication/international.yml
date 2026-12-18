@@ -1,181 +1,187 @@
 ---
 
-- title: SELENDIS&#58; Securing RDMA over Untrusted SmartNICs with Hardware-Enforced Protection
+- title: "SELENDIS: Securing RDMA over Untrusted SmartNICs with Hardware-Enforced Protection"
   author: Daehee Kang, Myungsung You and Taejune Park
   where: IEEE International Conference on Computer Communications 2027
   abbr: INFOCOM'27
   date: May. 2027.
 
-- title: MARIO&#58; Multi-stage adapter for reducing privacy leakage in split learning through representation exposure control
+- title: "MARIO: Multi-stage adapter for reducing privacy leakage in split learning through representation exposure control"
   author: Seongsu Moon and Taejune Park
   where: IEEE Annual Computer Security Applications Conference 2026
   abbr: ACSAC'26
   date: Dec. 2026.
 
-- title: SYMMETRA&#58; Semantic prompt sanitization for end-to-end utility-preserving privacy protection in LLM interactions
+- title: "[Poster] Embedding-Based Regex Candidate Retrieval for Dynamic DPI Rule Expansion"
+  author: Juyeon Jeong, Seongsu Moon and Taejune Park
+  where: IEEE Annual Computer Security Applications Conference 2026
+  abbr: ACSAC'26
+  date: Dec. 2026.
+
+- title: "SYMMETRA: Semantic prompt sanitization for end-to-end utility-preserving privacy protection in LLM interactions"
   author: Seongsu Moon, Juyeon Jeong and Taejune Park
   where: The 2026 Conference on Empirical Methods in Natural Language Processing-Findings
   abbr: EMNLP'26-Findings
   date: Oct. 2026.
 
-- title: RAGNAROS&#58; Large-scale regex processing acceleration with neural networks for DPI
+- title: "RAGNAROS: Large-scale regex processing acceleration with neural networks for DPI"
   author: Sebin Jo and Taejune Park
   where: 46th IEEE International Conference on Distributed Computing Systems
   abbr: ICDCS'26
   date: Jun. 2026.
 
-- title: HybridMesh&#58; A Hardware-software Hybrid Approach for Accelerating Service Mesh Ingress
+- title: "HybridMesh: A Hardware-software Hybrid Approach for Accelerating Service Mesh Ingress"
   author: Myoungsung You, Jaehyun Nam, Minjae Seo, Taejune Park, and Seungwon Shin
   where: The 23rd USENIX Symposium on Network Systems Design and Implementation
   abbr: NSDI'26
   date: May. 2026.
 
-- title: Comprehensive Performance Analysis of Security Applications on the BlueField-3 SmartNIC
+- title: "Comprehensive Performance Analysis of Security Applications on the BlueField-3 SmartNIC"
   author: Suhyeon Lee, Myoungsung You, Sooyeon Kim, and Taejune Park 
   where: Computer Networks(2025), 111830.
   abbr: COMNET
   date: Feb. 2026.
 
-- title: HardMesh&#58; Enabling High-performance Service Mesh Ingress Processing with SmartNICs (Shorts)
+- title: "HardMesh: Enabling High-performance Service Mesh Ingress Processing with SmartNICs (Shorts)"
   author: Myoungsung You, Jaehyun Nam, Minjae Seo, Taejune Park, and Seungwon Shin
   where: ACM SIGCOMM 2025
   abbr: SIGCOMM
   date: Sep. 2025
 
-- title: MUFFLER&#58; Secure Tor Traffic Obfuscation with Dynamic Connection Shuffling and Distributing
+- title: "MUFFLER: Secure Tor Traffic Obfuscation with Dynamic Connection Shuffling and Distributing"
   author: Minjae Seo, Myoungsung You, Jaehan Kim, Taejune Park, Seungwon Shin†, and Jinwoo Kim
   where: IEEE INFOCOM 2025.
   abbr: INFOCOM
   date: May. 2025
 
-- title: HashCraft&#58; The on-demand hash function generator using ANN and its verifier
+- title: "[Poster] HashCraft: The on-demand hash function generator using ANN and its verifier"
   author: Seongsu Moon and Taejune Park
   where: 2024 Annual Computer Security Applications Conference
   abbr: ACSAC
   date: Dec. 2024
 
-- title: KUBEROSY&#58; A Dynamic System Call Filtering Framework for Containers
+- title: "KUBEROSY: A Dynamic System Call Filtering Framework for Containers"
   author: Jin Her, Chi Hyeon Jo, Taejune Park, and Seungsoo Lee
   where: IEEE Access
   abbr: IEEE Access
   date: Oct. 2024
 
-- title: Fatriot&#58; Fault-Tolerant MEC Architecture for Mission-Critical Systems using a SmartNIC
+- title: "Fatriot: Fault-Tolerant MEC Architecture for Mission-Critical Systems using a SmartNIC"
   author: Taejune Park, Myoungsung You, Jinwoo Kim, and Seungsoo Lee
   where: Journal of Networking and Computer Applications
   abbr: JNCA
   date: Aug. 2024
 
-- title: Poster&#58; Towards a Secure and Practical System to Obfuscate Tor Network Traffic
+- title: "Poster: Towards a Secure and Practical System to Obfuscate Tor Network Traffic"
   author: Minjae Seo, Myoungsung You, Taejune Park, Seungwon Shin, and Jinwoo Kim
   where: 8th IEEE European Symposium on Security and Privacy
   abbr: EuroS&P
   date: May. 2023
 
-- title: Extended SDN Data Plane Architecture for In-Network Security Services
+- title: "Extended SDN Data Plane Architecture for In-Network Security Services"
   author: Jinwoo Kim, Yeonkeun Kim, Vinod Yegneswaran, Phillip Porras, Seungwon Shin and Taejune Park
   where: Computers and Security
   abbr: COMSEC
   date: Jan. 2023
 
-- title: Heimdallr&#58; Fingerprinting SD-WAN Control-Plane Architecture via Encrypted Control Traffic
+- title: "Heimdallr: Fingerprinting SD-WAN Control-Plane Architecture via Encrypted Control Traffic"
   author: Minjae Seo, Jaehan Kim, Eduard Marin, Myeongsung You, Taejune Park, Seungsoo Lee, Seungwon Shin and Jinwoo Kim
   where: The Annual Computer Security Applications Conference
   abbr: ACSAC
   date: Dec. 2022
 
-- title: Reconfigurable Regular Expression Matching Architecture for Real-time Pattern Update and Payload Inspection
+- title: "Reconfigurable Regular Expression Matching Architecture for Real-time Pattern Update and Payload Inspection"
   author: Jaehyun Nam, Seung Ho Na, Seungwon Shin and Taejune Park
   where: Journal of Networking and Computer Applications
   abbr: JNCA
   date: Dec. 2022
 
-- title: MECaNIC&#58; SmartNIC to Assist URLLC Processing in Multi-Access Edge Computing Platforms
+- title: "MECaNIC: SmartNIC to Assist URLLC Processing in Multi-Access Edge Computing Platforms"
   author: Taejune Park, Myoungsung You, Jian Cui, Youngjin Jin, Kilho Lee and Seungwon Shin 
   where: The 30th IEEE International Conference on Network Protocols 
   abbr: ICNP
   date: Oct. 2022
 
 
-- title: Supporting Ultra-Low Latency Mixed-Criticality Communication Using Hardware-Based Data Plane Architecture
+- title: "Supporting Ultra-Low Latency Mixed-Criticality Communication Using Hardware-Based Data Plane Architecture"
   author: Taejune Park and Kilho Lee
   where: Journal of Networking and Computer Applications
   abbr: JNCA
   date: Aug. 2022
 
-- title: Reinhardt&#58; Real-time Reconfigurable Hardware Architecture for Regular Expression Matching in DPI
+- title: "Reinhardt: Real-time Reconfigurable Hardware Architecture for Regular Expression Matching in DPI"
   author: Taejune park, Jaehyun Nam, Seung Ho Na, Jaewoong Chung and Seungwon Shin 
   where: Annual Computer Security Application Conference 2021
   abbr: ACSAC
   date: Dec. 2021
 
-- title: Formullar&#58; An FPGA-based network testing tool for flexible and precise measurement of Ultra-Low Latency networking systems        
+- title: "Formullar: An FPGA-based network testing tool for flexible and precise measurement of Ultra-Low Latency networking systems"
   author: Taejune Park, Seungwon Shin, Insik Shin and Kilho Lee
   where: Computer Networks 185, 107689	
   abbr: COMNET
   date: Feb. 2021
 
-- title: Mobius&#58; Packet re-processing hardware architecture for rich policy handling on a network processor
+- title: "Mobius: Packet re-processing hardware architecture for rich policy handling on a network processor"
   author: Taejune Park and Seungwon Shin
   where: Journal of Network and Systems Management 29 (1), 1-26	
   abbr: JONS
   date: Jan. 2021
 
-- title: SODA&#58; A Software-defined Security Framework for IoT Environments
+- title: "SODA: A Software-defined Security Framework for IoT Environments"
   author: Yeonkeun Kim, Jaehyun Nam, Taejune Park, Sandra Scott-Hayward, and Seungwon Shin
   where: Computer Networks 163, 106889	
   abbr: COMNET
   date: Nov. 2019
 
-- title: DPX&#58; Data-Plane eXtensions for SDN Security Service Instantiation
+- title: "DPX: Data-Plane eXtensions for SDN Security Service Instantiation"
   author: Taejune Park, Yeonkeun Kim, Vinod Yegneswaran, Phillip Porras, Zhaoyan Xu, Kyungsoo Park, and Seungwon Shin
   where: The 16th Conference on Detection of Intrusions and Malware & Vulnerability Assessment, Gothenburg, Sweden
   abbr: DIMVA
   date: Jun. 2019
 
-- title: MC-SDN&#58; Supporting Mixed-Criticality Real-Time Communication Using Software-Defined Networking
+- title: "MC-SDN: Supporting Mixed-Criticality Real-Time Communication Using Software-Defined Networking"
   author: Kilho Lee, Minsu Kim, Taejune Park, Hoon Sung Chwa, Jinkyu Lee, Seungwon Shin, and Insik Shin
   where: IEEE Internet of Things Journal 6 (4), 6325-6344	
   abbr: IoT
   date: May. 2019
 
-- title: MC-SDN&#58; Supporting Mixed-Criticality Scheduling on Switched-Ethernet Using Software-Defined Networking
+- title: "MC-SDN: Supporting Mixed-Criticality Scheduling on Switched-Ethernet Using Software-Defined Networking"
   author: Kilho Lee, Taejune Park, Minsu Kim, Hoon Sung Chwa, Jinkyu Lee, Seungwon Shin, and Insik Shin
   where: The 39th IEEE Real-Time Systems Symposium, Nashville, TN, USA
   abbr: RTSS
   date: Dec. 2018
 
-- title: HEX Switch&#58; Hardware-assisted security extensions of OpenFlow
+- title: "HEX Switch: Hardware-assisted security extensions of OpenFlow"
   author: Taejune Park, Zhaoyan Xu, and Seungwon Shin
-  where: ACM SIGCOMM 2018 Workshop on Security in Softwarized Networks&#58; Prospects and Challenges, Budapest, Hungary 
+  where: "ACM SIGCOMM 2018 Workshop on Security in Softwarized Networks: Prospects and Challenges, Budapest, Hungary"
   abbr: SIGCOMM-SecSoN
   date: Aug. 2018
 
-- title: Flow Wars&#58; Systemizing the Attack Surface and Defenses in Software-Deﬁned Networks
+- title: "Flow Wars: Systemizing the Attack Surface and Defenses in Software-Deﬁned Networks"
   author: Changhoon Yoon, Seungsoo Lee, Heedo Kang, Taejune Park, Seungwon Shin, Vinod Yegneswaran, Phillip Porras, and Guofei Gu
   where: IEEE/ACM Transactions on Networking 25 (6), 3514-3530	
   abbr: ToN
   date: Sep. 2017
 
-- title: QoSE&#58; Quality of SEcurity (A network security module using a distributed NFV)
+- title: "QoSE: Quality of SEcurity (A network security module using a distributed NFV)"
   author: Taejune Park, Yeonkeun Kim, Jaehyun Park, Hyunmin Suh, Byeongdo Hong, and Seungwon Shin
   where: IEEE International Conference on Communications 2016, Kuala Lumpur, Malaysia
   abbr: ICC
   date: May. 2016
 
-- title: UNISAFE&#58; A union of security actions for software switches
+- title: "UNISAFE: A union of security actions for software switches"
   author: Taejune Park, Yeonkeun Kim, and Seungwon Shin
   where: ACM International Workshop on Security in Software Defined Networks & Network Function Virtualization 2016, New Orleans, LA, USA
   abbr: SDN-NFV Security
   date: Mar. 2016
 
-- title: A Playground for Software-defined Networking Security (Poster)
+- title: "A Playground for Software-defined Networking Security (Poster)"
   author: Seunghyeon Lee, Chanhee Lee, Hyeonseong Jo, Jinwoo Kim, Seungsoo Lee, Jaehyun Nam, Taejune Park, Changhoon Yoon, Yeonkeun Kim, Heedo Kang, and Seungwon Shin
   where: ACM SIGCOMM Symposium On SDN Research 2015, Santa Clara, CA, USA
   abbr: SOSR
   date: Jun. 2015
 
-- title: Enabling Security Functions with SDN&#58; A Feasibility Study
+- title: "Enabling Security Functions with SDN: A Feasibility Study"
   author: Changhoon Yoon, Taejune Park, Seungsoo Lee, Heedo Kang, Seungwon Shin, and Zonghua Zhang
   where: Computer Networks 85, 19-35	
   abbr: COMNET

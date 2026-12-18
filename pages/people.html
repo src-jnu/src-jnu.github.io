@@ -50,8 +50,9 @@ title: SRC Lab.
                             <p class="alumni-role">{{ person.role }}</p>
                             {% endif %}
 
-                            {% if person.job %}
-                            <p class="alumni-job">{{ person.job }}</p>
+                            {% assign employer = person.employer | default: person.job | strip %}
+                            {% if employer != empty %}
+                            <p class="alumni-job">{{ employer | escape }}</p>
                             {% endif %}
                         </div>
                     </div>
